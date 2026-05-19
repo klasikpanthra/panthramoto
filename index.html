@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PanthraMoto - Classic Motorcycle Journey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid #ff6b35;
+        }
+        
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            color: #ddd;
+        }
+        
+        nav {
+            background-color: #ff6b35;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+        
+        nav a:hover {
+            opacity: 0.8;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        section {
+            margin-bottom: 50px;
+        }
+        
+        h2 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+            border-bottom: 3px solid #ff6b35;
+            padding-bottom: 10px;
+        }
+        
+        .bike-card {
+            background: #f5f5f5;
+            border-left: 5px solid #ff6b35;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .bike-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .bike-card h3 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+        
+        footer p {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏍️ PanthraMoto</h1>
+        <p>A personal journey through classic motorcycle culture</p>
+        <p>Dokumenting the Ducati Monster, Benelli Imperiale, and future rides under the Klasik Panthra brand</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#bikes">My Bikes</a></li>
+            <li><a href="#maintenance">Maintenance</a></li>
+            <li><a href="#stories">Ride Stories</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="home">
+            <h2>Welcome to PanthraMoto</h2>
+            <p>
+                This is the home of my motorcycle passion and documentation. Whether you're a fellow moto enthusiast 
+                or curious about the classic motorcycle scene, you'll find maintenance notes, ride stories, and insights 
+                into building and maintaining classic machines.
+            </p>
+        </section>
+        
+        <section id="bikes">
+            <h2>My Bikes</h2>
+            
+            <div class="bike-card">
+                <h3>Ducati Monster</h3>
+                <p>
+                    The iconic Ducati Monster represents the quintessential modern classic. With its distinctive trellis 
+                    frame and exposed design, it's a machine that demands attention on any road. Learn about maintenance, 
+                    modifications, and the stories behind every ride.
+                </p>
+            </div>
+            
+            <div class="bike-card">
+                <h3>Benelli Imperiale</h3>
+                <p>
+                    The Benelli Imperiale captures the essence of classic cruiser styling with modern reliability. 
+                    Comfortable for long rides while maintaining that retro aesthetic that pays homage to vintage 
+                    motorcycle culture.
+                </p>
+            </div>
+            
+            <div class="bike-card">
+                <h3>Future Rides</h3>
+                <p>
+                    The journey doesn't stop here. More bikes are planned, each adding to the Klasik Panthra collection. 
+                    Stay tuned for updates on upcoming acquisitions and restorations.
+                </p>
+            </div>
+        </section>
+        
+        <section id="maintenance">
+            <h2>Maintenance & Technical</h2>
+            <p>
+                Coming soon: Detailed maintenance logs, troubleshooting guides, and technical documentation for keeping 
+                your classic motorcycles running strong. From oil changes to major overhauls, every detail matters.
+            </p>
+        </section>
+        
+        <section id="stories">
+            <h2>Ride Stories</h2>
+            <p>
+                Every ride tells a story. This section will document memorable journeys, road conditions, encounters, 
+                and the pure joy of riding classic motorcycles. Check back often for new adventures.
+            </p>
+        </section>
+        
+        <section id="about">
+            <h2>About Klasik Panthra</h2>
+            <p>
+                Klasik Panthra is more than just a brand—it's a lifestyle dedicated to preserving and celebrating 
+                classic motorcycle culture. Through meticulous maintenance, thoughtful modifications, and sharing knowledge, 
+                we keep the spirit of classic motorcycles alive for future generations.
+            </p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 PanthraMoto - Klasik Panthra Brand</p>
+        <p>Celebrating Classic Motorcycle Culture</p>
+        <p>Built with ❤️ and preserved on GitHub Pages</p>
+    </footer>
+</body>
+</html>
